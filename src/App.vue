@@ -1,28 +1,43 @@
 <template>
-  <div id="app">
-    <img alt="Vue logo" src="./assets/logo.png">
-    <HelloWorld msg="Welcome to Your Vue.js App"/>
-  </div>
+  <v-app>
+    <v-app-bar
+      app
+      color="primary"
+      dark
+    >
+      Translate App using google API
+    </v-app-bar>
+
+    <v-main style="margin-top: 24px">
+      <Translator/>
+    </v-main>
+
+    <v-footer style="background-color: blue;">
+      <div class="footer center">
+        Powered by Vue JS
+      </div>
+    </v-footer>
+  </v-app>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import Translator from './components/Translator.vue';
 
 export default {
   name: 'App',
+
   components: {
-    HelloWorld
+    Translator
   }
-}
+};
 </script>
 
 <style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.footer{
+  color: white;
   text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
+}
+.center{
+  text-align: center;
 }
 </style>
